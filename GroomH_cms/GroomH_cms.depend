@@ -1,0 +1,55 @@
+# depslib dependency file v1.0
+1795885579 source:d:\groomhearts_cms\groomh_cms\login_and_signup.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<conio.h>
+	"login_and_signup.h"
+	"screen_and_password.h"
+
+1795881666 d:\groomhearts_cms\groomh_cms\login_and_signup.h
+
+1795859730 d:\groomhearts_cms\groomh_cms\screen_and_password.h
+
+1795862873 source:d:\groomhearts_cms\groomh_cms\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"screen_and_password.h"
+	"login_and_signup.h"
+	"complaints.h"
+	"menus.h"
+
+1795859730 source:d:\groomhearts_cms\groomh_cms\screen_and_password.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	"screen_and_password.h"
+
+1795859730 source:d:\groomhearts_cms\groomh_cms\login_and_signup.h
+
+1795859730 source:d:\groomhearts_cms\groomh_cms\screen_and_password.h
+
+1795866221 source:d:\groomhearts_cms\groomh_cms\complaints.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"complaints.h"
+	"screen_and_password.h"
+	"login_and_signup.h"
+
+1795862873 d:\groomhearts_cms\groomh_cms\complaints.h
+	"login_and_signup.h"
+
+1795862873 d:\groomhearts_cms\groomh_cms\menus.h
+	"login_and_signup.h"
+
+1795862873 source:d:\groomhearts_cms\groomh_cms\menus.c
+	<stdio.h>
+	"menus.h"
+	"screen_and_password.h"
+	"login_and_signup.h"
+	"complaints.h"
+

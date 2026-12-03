@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Styles>
+  <Style ss:ID="Header">
+   <Font ss:Bold="1" ss:Color="#FFFFFF" ss:Size="11"/>
+   <Interior ss:Color="#1F4E78" ss:Pattern="Solid"/>
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="Cell">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Complaints">
+  <Table>
+   <Column ss:Width="65"/>
+   <Column ss:Width="148"/>
+   <Column ss:Width="106"/>
+   <Column ss:Width="190"/>
+   <Column ss:Width="260"/>
+   <Column ss:Width="78"/>
+   <Column ss:Width="134"/>
+   <Column ss:Width="260"/>
+   <Column ss:Width="127"/>
+   <Row ss:Height="24">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">ID</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">ClientEmail</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">ClientName</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Category</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Description</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Status</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">AssignedStaff</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Reply</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Feedback</Data></Cell>
+   </Row>
+   <Row ss:Height="24">
+    <Cell ss:StyleID="Cell"><Data ss:Type="Number">1001</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">tasin@gmail.com</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">TASIN</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Other Service Issue</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">you are dealy to replay massageses</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Solved</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">staf33@gmail.com</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">sorry sir/mam ; plz; chack your inbox.</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No feedback yet</Data></Cell>
+   </Row>
+   <Row ss:Height="40">
+    <Cell ss:StyleID="Cell"><Data ss:Type="Number">1002</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">tasin@gmail.com</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">TASIN</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Fabric/Stitching Quality</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">your fabrics are well and good quality but colour ot mached with photo</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Pending</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Unassigned</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No reply yet</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No feedback yet</Data></Cell>
+   </Row>
+   <Row ss:Height="24">
+    <Cell ss:StyleID="Cell"><Data ss:Type="Number">1003</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">shanto12@gmail.com</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">fuad shannto</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Delivery Delay</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">3days oe;;still i cant nnot get myy bag</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Pending</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Unassigned</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No reply yet</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No feedback yet</Data></Cell>
+   </Row>
+   <Row ss:Height="40">
+    <Cell ss:StyleID="Cell"><Data ss:Type="Number">1004</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">rowji12@gmail.com</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String"> rowji</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Other Service Issue</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">your staffs arent good;next day me vidited your shop;i fell they are ignore me</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Pending</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">Unassigned</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No reply yet</Data></Cell>
+    <Cell ss:StyleID="Cell"><Data ss:Type="String">No feedback yet</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>
